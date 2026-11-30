@@ -72,11 +72,10 @@ into either trash or recycling compartments.
 - `docs/`: Full technical report
 - `media/`: Images, diagrams, and demos
 
-## Future Improvements
+## Roadmap
 - Camera-based classification with ML
 - IoT logging and analytics dashboard
 - Battery-powered operation
-- Improved enclosure and mechanics
 
 ## How to Run
 1. Install Arduino IDE
